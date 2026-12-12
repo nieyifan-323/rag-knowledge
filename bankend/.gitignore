@@ -1,0 +1,15 @@
+# python 后端
+.venv/
+.env
+__pycache__/
+*.pyc
+
+# 前端 node
+node_modules/
+dist/
+npm-debug.log
+
+# IDE
+.idea/
+.vscode/
+
