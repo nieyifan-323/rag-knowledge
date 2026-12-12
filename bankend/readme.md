@@ -5,6 +5,7 @@
 实现文档向量化入库、向量检索、大模型问答，提供 RAG 对话接口。
 
 ## 项目结构
+```
 bankend/
 ├── app/
 │   ├── __init__.py
@@ -19,7 +20,7 @@ bankend/
 ├── env.example          # 配置模板，提交到仓库
 ├── .gitignore
 └── requirements.txt     # 依赖清单
-
+```
 
 ### 1. 安装依赖
 ```bash
